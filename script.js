@@ -199,14 +199,10 @@ let musicLinks = {
   [ARTIST_ONE]: {
     SUBVERT: "https://www.subvert.fm/anhedonia-schizophrenica-nevrosa",
     BANDCAMP: "https://anhedoniaschizophrenicanevrosa.bandcamp.com/",
-    TIDAL: "https://tidal.com/artist/62513676",
-    "網易雲音樂": "https://music.163.com/#/artist?id=98949119"
   },
   [ARTIST_TWO]: {
     SUBVERT: "https://www.subvert.fm/keyheart",
     BANDCAMP: "https://karahanarete.bandcamp.com/",
-    TIDAL: "https://tidal.com/artist/48858719",
-    "網易雲音樂": "https://music.163.com/#/artist?id=56107302"
   }
 };
 
@@ -231,6 +227,48 @@ let digitalWorks = [
     description: "Douceur d'une vague puissante, dont son qui s'en échappe souffle après avoir laissé l'air brumeux.", 
     date: "3/26/2025", 
     imageUrl: "images/digital-works/Vagues-et-Brumes.png"
+  }
+  { 
+    id: "work4", 
+    title: "work4", 
+    description: "///", 
+    date: "x/xx/xxxx", 
+    imageUrl: "none"
+  }
+   { 
+    id: "work5", 
+    title: "work5", 
+    description: "///", 
+    date: "x/xx/xxxx", 
+    imageUrl: "none"
+  }
+   { 
+    id: "work6", 
+    title: "work6", 
+    description: "///", 
+    date: "x/xx/xxxx", 
+    imageUrl: "none"
+  }
+   { 
+    id: "work7", 
+    title: "work7", 
+    description: "///", 
+    date: "x/xx/xxxx", 
+    imageUrl: "none"
+  }
+   { 
+    id: "work8", 
+    title: "work8", 
+    description: "///", 
+    date: "x/xx/xxxx", 
+    imageUrl: "none"
+  }
+   { 
+    id: "work9", 
+    title: "work9", 
+    description: "///", 
+    date: "x/xx/xxxx", 
+    imageUrl: "none"
   }
 ];
 
