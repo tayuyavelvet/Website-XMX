@@ -246,14 +246,14 @@ let digitalWorks = [
     id: "dragonbleu", 
     title: "Dragon Bleu", 
     description: "Dragon aqueux", 
-    date: "x/xx/xxxx", 
+    date: "2025", 
     imageUrl: "images/digital-works/blue-dragon.png"
   },
   { 
     id: "cityofangels", 
     title: "La Cité Des Anges", 
     description: "|||", 
-    date: "x/xx/xxxx", 
+    date: "04/2025", 
     imageUrl: "images/digital-works/city-art.png"
   },
   { 
@@ -337,43 +337,36 @@ let digitalWorks = [
     id: "puppetgames", 
     title: "Puppet Games", 
     description: "Cover Art for 'One Fits All, And All Fits One (Puppet Games)'", 
-    date: "x/xx/xxxx", 
+    date: "9/12/2025", 
     imageUrl: "images/digital-works/Puppet-Games-Cover.png"
   },
   {
     id: "tpplc",
     title: "The Peculiar Perichromatic Lamb Club",
     description: "Cover Art for 'The Peculiar Perichromatic Lamb Club'",
-    date: "x/xx/xxxx",
+    date: "16/01/2026",
     imageUrl: "images/digital-works/The-Peculiar-Perichromatic-Lamb-Club-Cover.png"
   },
   { 
     id: "supernova", 
     title: "Supernova", 
     description: "Cover Art for 'Supernova'", 
-    date: "x/xx/xxxx", 
+    date: "11/2024", 
     imageUrl: "images/digital-works/supernova-cover.png"
   },
   {
     id: "dwarves",
     title: "Dwarf",
     description: "",
-    date: "x/xx/xxxx",
+    date: "11/2024",
     imageUrl: "images/digital-works/dwarf.png"
   },
   { 
     id: "innerpeace", 
     title: "Inner Peace", 
     description: "Cover Art for 'Inner Peace'", 
-    date: "x/xx/xxxx", 
+    date: "2/11/2024", 
     imageUrl: "images/digital-works/inner-peace-cover.png"
-  },
-  {
-    id: "lightb",
-    title: "B side A",
-    description: "|||",
-    date: "x/xx/xxxx",
-    imageUrl: "images/digital-works/light-B.png"
   },
 ];
 
