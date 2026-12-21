@@ -350,7 +350,7 @@ let digitalWorks = [
   { 
     id: "supernova", 
     title: "Supernova", 
-    description: "Cover Art for 'Supernova, made in china, inspiration from temples and chinese architecture'", 
+    description: "Cover Art for 'Supernova', made in china, inspiration from temples and chinese architecture", 
     date: "11/2024", 
     imageUrl: "images/digital-works/supernova-cover.png"
   },
