@@ -229,46 +229,151 @@ let digitalWorks = [
     imageUrl: "images/digital-works/Vagues-et-Brumes.png"
   },
   { 
-    id: "work4", 
-    title: "work4", 
-    description: "///", 
+    id: "volition", 
+    title: "La Volition Au Sein Du Chaos", 
+    description: "|||", 
     date: "x/xx/xxxx", 
-    imageUrl: "none"
+    imageUrl: "images/digital-works/abstract-concepts"
   },
   { 
-    id: "work5", 
-    title: "work5", 
-    description: "///", 
+    id: "aodun", 
+    title: "Aodun", 
+    description: "|||", 
     date: "x/xx/xxxx", 
-    imageUrl: "none"
+    imageUrl: "images/digital-works/aodun"
   },
   { 
-    id: "work6", 
-    title: "work6", 
-    description: "///", 
+    id: "dragonbleu", 
+    title: "Dragon Bleu", 
+    description: "Dragon aqueux", 
     date: "x/xx/xxxx", 
-    imageUrl: "none"
+    imageUrl: "images/digital-works/blue-dragon"
   },
   { 
-    id: "work7", 
-    title: "work7", 
-    description: "///", 
+    id: "cityofangels", 
+    title: "La Cité Des Anges", 
+    description: "|||", 
     date: "x/xx/xxxx", 
-    imageUrl: "none"
+    imageUrl: "images/digital-works/city-art"
   },
   { 
-    id: "work8", 
-    title: "work8", 
-    description: "///", 
+    id: "theknight", 
+    title: "The Knight", 
+    description: "|||", 
     date: "x/xx/xxxx", 
-    imageUrl: "none"
+    imageUrl: "images/digital-works/knight"
   },
   { 
-    id: "work9", 
-    title: "work9", 
-    description: "///", 
+    id: "lighta", 
+    title: "A Side A", 
+    description: "|||", 
     date: "x/xx/xxxx", 
-    imageUrl: "none"
+    imageUrl: "image/digital-works/light-A"
+  }
+  {
+    id: "lightb",
+    title: "B side A",
+    description: "|||",
+    date: "x/xx/xxxx",
+    imageUrl: "image/digital-works/light-B"
+  }
+    { 
+    id: "darka", 
+    title: "A Side B", 
+    description: "|||", 
+    date: "x/xx/xxxx", 
+    imageUrl: "image/digital-works/dark-A"
+  }
+  {
+    id: "darkb",
+    title: "B side B",
+    description: "|||",
+    date: "x/xx/xxxx",
+    imageUrl: "image/digital-works/dark-B"
+  }
+    { 
+    id: "untitled3", 
+    title: "Untitled", 
+    description: "|||", 
+    date: "x/xx/xxxx", 
+    imageUrl: "image/digital-works/untitled-art-3"
+  }
+  {
+    id: "untitled4",
+    title: "Untitled",
+    description: "|||",
+    date: "x/xx/xxxx",
+    imageUrl: "image/digital-works/spiral-art"
+  }
+    { 
+    id: "untitled2", 
+    title: "Untitled", 
+    description: "|||", 
+    date: "x/xx/xxxx", 
+    imageUrl: "image/digital-works/untitled-art-2"
+  }
+  {
+    id: "untitled5",
+    title: "Untitled",
+    description: "|||",
+    date: "x/xx/xxxx",
+    imageUrl: "image/digital-works/untitled-art"
+  }
+    { 
+    id: "masque", 
+    title: "Masque", 
+    description: "|||", 
+    date: "x/xx/xxxx", 
+    imageUrl: "image/digital-works/the-mask"
+  }
+  {
+    id: "untitled6",
+    title: "Untitled",
+    description: "|||",
+    date: "x/xx/xxxx",
+    imageUrl: "image/digital-works/untitled-emo"
+  }
+    { 
+    id: "puppetgames", 
+    title: "Puppet Games", 
+    description: "Cover Art for 'One Fits All, And All Fits One (Puppet Games)'", 
+    date: "x/xx/xxxx", 
+    imageUrl: "image/digital-works/Pupplet-Games-Cover"
+  }
+  {
+    id: "tpplc",
+    title: "The Peculiar Perichromatic Lamb Club",
+    description: "Cover Art for 'The Peculiar Perichromatic Lamb Club'",
+    date: "x/xx/xxxx",
+    imageUrl: "image/digital-works/The-Peculiar-Perichromatic-Lamb-Club"
+  }
+    { 
+    id: "supernova", 
+    title: "Supernova", 
+    description: "Cover Art for 'Supernova'", 
+    date: "x/xx/xxxx", 
+    imageUrl: "image/digital-works/supernova-cover"
+  }
+  {
+    id: "dwarves",
+    title: "Dwarf",
+    description: "",
+    date: "x/xx/xxxx",
+    imageUrl: "image/digital-works/dwarf"
+  }
+    { 
+    id: "innerpeace", 
+    title: "Inner Peace", 
+    description: "Cover Art for 'Inner Peace'", 
+    date: "x/xx/xxxx", 
+    imageUrl: "image/digital-works/inner-peace-cover"
+  }
+  {
+    id: "lightb",
+    title: "B side A",
+    description: "|||",
+    date: "x/xx/xxxx",
+    imageUrl: "image/digital-works/light-B"
   }
 ];
 
