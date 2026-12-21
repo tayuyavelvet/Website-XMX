@@ -233,148 +233,148 @@ let digitalWorks = [
     title: "La Volition Au Sein Du Chaos", 
     description: "|||", 
     date: "x/xx/xxxx", 
-    imageUrl: "images/digital-works/abstract-concepts"
+    imageUrl: "images/digital-works/abstract-concepts.png"
   },
   { 
     id: "aodun", 
     title: "Aodun", 
     description: "|||", 
     date: "x/xx/xxxx", 
-    imageUrl: "images/digital-works/aodun"
+    imageUrl: "images/digital-works/aodun.png"
   },
   { 
     id: "dragonbleu", 
     title: "Dragon Bleu", 
     description: "Dragon aqueux", 
     date: "x/xx/xxxx", 
-    imageUrl: "images/digital-works/blue-dragon"
+    imageUrl: "images/digital-works/blue-dragon.png"
   },
   { 
     id: "cityofangels", 
     title: "La Cité Des Anges", 
     description: "|||", 
     date: "x/xx/xxxx", 
-    imageUrl: "images/digital-works/city-art"
+    imageUrl: "images/digital-works/city-art.png"
   },
   { 
     id: "theknight", 
     title: "The Knight", 
     description: "|||", 
     date: "x/xx/xxxx", 
-    imageUrl: "images/digital-works/knight"
+    imageUrl: "images/digital-works/knight.png"
   },
   { 
     id: "lighta", 
     title: "A Side A", 
     description: "|||", 
     date: "x/xx/xxxx", 
-    imageUrl: "image/digital-works/light-A"
-  }
+    imageUrl: "images/digital-works/light-A.png"
+  },
   {
     id: "lightb",
     title: "B side A",
     description: "|||",
     date: "x/xx/xxxx",
-    imageUrl: "image/digital-works/light-B"
-  }
-    { 
+    imageUrl: "images/digital-works/light-B.png"
+  },
+  { 
     id: "darka", 
     title: "A Side B", 
     description: "|||", 
     date: "x/xx/xxxx", 
-    imageUrl: "image/digital-works/dark-A"
-  }
+    imageUrl: "images/digital-works/dark-A.png"
+  },
   {
     id: "darkb",
     title: "B side B",
     description: "|||",
     date: "x/xx/xxxx",
-    imageUrl: "image/digital-works/dark-B"
-  }
-    { 
+    imageUrl: "images/digital-works/dark-B.png"
+  },
+  { 
     id: "untitled3", 
     title: "Untitled", 
     description: "|||", 
     date: "x/xx/xxxx", 
-    imageUrl: "image/digital-works/untitled-art-3"
-  }
+    imageUrl: "images/digital-works/untitled-art-3.png"
+  },
   {
     id: "untitled4",
     title: "Untitled",
     description: "|||",
     date: "x/xx/xxxx",
-    imageUrl: "image/digital-works/spiral-art"
-  }
-    { 
+    imageUrl: "images/digital-works/spiral-art.png"
+  },
+  { 
     id: "untitled2", 
     title: "Untitled", 
     description: "|||", 
     date: "x/xx/xxxx", 
-    imageUrl: "image/digital-works/untitled-art-2"
-  }
+    imageUrl: "images/digital-works/untitled-art-2.png"
+  },
   {
     id: "untitled5",
     title: "Untitled",
     description: "|||",
     date: "x/xx/xxxx",
-    imageUrl: "image/digital-works/untitled-art"
-  }
-    { 
+    imageUrl: "images/digital-works/untitled-art.png"
+  },
+  { 
     id: "masque", 
     title: "Masque", 
     description: "|||", 
     date: "x/xx/xxxx", 
-    imageUrl: "image/digital-works/the-mask"
-  }
+    imageUrl: "images/digital-works/the-mask.png"
+  },
   {
     id: "untitled6",
     title: "Untitled",
     description: "|||",
     date: "x/xx/xxxx",
-    imageUrl: "image/digital-works/untitled-emo"
-  }
-    { 
+    imageUrl: "images/digital-works/untitled-emo.png"
+  },
+  { 
     id: "puppetgames", 
     title: "Puppet Games", 
     description: "Cover Art for 'One Fits All, And All Fits One (Puppet Games)'", 
     date: "x/xx/xxxx", 
-    imageUrl: "image/digital-works/Pupplet-Games-Cover"
-  }
+    imageUrl: "images/digital-works/Puppet-Games-Cover.png"
+  },
   {
     id: "tpplc",
     title: "The Peculiar Perichromatic Lamb Club",
     description: "Cover Art for 'The Peculiar Perichromatic Lamb Club'",
     date: "x/xx/xxxx",
-    imageUrl: "image/digital-works/The-Peculiar-Perichromatic-Lamb-Club"
-  }
-    { 
+    imageUrl: "images/digital-works/The-Peculiar-Perichromatic-Lamb-Club-Cover.png"
+  },
+  { 
     id: "supernova", 
     title: "Supernova", 
     description: "Cover Art for 'Supernova'", 
     date: "x/xx/xxxx", 
-    imageUrl: "image/digital-works/supernova-cover"
-  }
+    imageUrl: "images/digital-works/supernova-cover.png"
+  },
   {
     id: "dwarves",
     title: "Dwarf",
     description: "",
     date: "x/xx/xxxx",
-    imageUrl: "image/digital-works/dwarf"
-  }
-    { 
+    imageUrl: "images/digital-works/dwarf.png"
+  },
+  { 
     id: "innerpeace", 
     title: "Inner Peace", 
     description: "Cover Art for 'Inner Peace'", 
     date: "x/xx/xxxx", 
-    imageUrl: "image/digital-works/inner-peace-cover"
-  }
+    imageUrl: "images/digital-works/inner-peace-cover.png"
+  },
   {
     id: "lightb",
     title: "B side A",
     description: "|||",
     date: "x/xx/xxxx",
-    imageUrl: "image/digital-works/light-B"
-  }
+    imageUrl: "images/digital-works/light-B.png"
+  },
 ];
 
 let physicalWorks = [
