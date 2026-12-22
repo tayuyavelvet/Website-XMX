@@ -308,7 +308,12 @@
     } catch (error) {
       state.quote = null;
       renderQuote(container, null);
-      if (code) setMessage(container, error.message || t("invalidCode"), "error");
+      if (code) {
+        state.appliedCoupon = "";
+        const input = container.querySelector("#xmx-coupon-code");
+        if (input) input.value = "";
+        setMessage(container, error.message || t("invalidCode"), "error");
+      }
       return null;
     }
   }
@@ -323,8 +328,9 @@
       return;
     }
     if (!selectedItems().length) {
-      state.appliedCoupon = code;
-      setMessage(container, t("codeApplied"), "success");
+      state.appliedCoupon = "";
+      if (input) input.value = "";
+      setMessage(container, t("empty"), "info");
       return;
     }
     const button = container.querySelector("#xmx-apply-coupon");
@@ -335,6 +341,7 @@
       setMessage(container, t("validCode"), "success");
     } else {
       state.appliedCoupon = "";
+      if (input) input.value = "";
       setMessage(container, t("invalidCode"), "error");
     }
     if (button) { button.disabled = false; button.textContent = t("apply"); }
