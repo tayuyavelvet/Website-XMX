@@ -15,9 +15,6 @@ const translations = {
     digitalHeader: "ŒUVRES NUMÉRIQUES — CLIQUER SUR L'IMAGE",
     physicalHeader: "ŒUVRES PHYSIQUES",
     shopHeader: "BOUTIQUE",
-    shopText: "Marchandise officielle et éditions physiques.",
-    shopButton: "ACCÉDER À SHOPIFY",
-    shopPlaceholder: "*boutique Shopify pas encore créée",
     blogHeader: "BLOG / JOURNAL",
     searchPlaceholder: "rechercher titre ou contenu",
     allCategories: "toutes catégories",
@@ -45,9 +42,6 @@ const translations = {
     digitalHeader: "DIGITAL WORKS — CLICK IMAGE",
     physicalHeader: "PHYSICAL WORKS",
     shopHeader: "SHOP",
-    shopText: "Official merchandise & physical releases.",
-    shopButton: "REDIRECT TO SHOPIFY",
-    shopPlaceholder: "*shopify store not yet created",
     blogHeader: "BLOG / JOURNAL",
     searchPlaceholder: "search title or body",
     allCategories: "all categories",
@@ -75,9 +69,6 @@ const translations = {
     digitalHeader: "DIGITALE WERKE — AUF BILD KLICKEN",
     physicalHeader: "PHYSIKALISCHE WERKE",
     shopHeader: "SHOP",
-    shopText: "Offizielle Merchandise & physische Veröffentlichungen.",
-    shopButton: "ZU SHOPIFY",
-    shopPlaceholder: "*Shopify-Store noch nicht erstellt",
     blogHeader: "BLOG / JOURNAL",
     searchPlaceholder: "Titel oder Inhalt durchsuchen",
     allCategories: "alle kategorien",
@@ -105,9 +96,6 @@ const translations = {
     digitalHeader: "數位作品 — 點擊圖片",
     physicalHeader: "實體作品",
     shopHeader: "商店",
-    shopText: "官方周邊及實體發行。",
-    shopButton: "前往SHOPIFY",
-    shopPlaceholder: "*Shopify商店尚未建立",
     blogHeader: "部落格 / 文章",
     searchPlaceholder: "搜尋標題或內容",
     allCategories: "所有分類",
@@ -135,9 +123,6 @@ const translations = {
     digitalHeader: "デジタル作品 — 画像をクリック",
     physicalHeader: "フィジカル作品",
     shopHeader: "ショップ",
-    shopText: "公式グッズ & フィジカルリリース。",
-    shopButton: "SHOPIFYへ",
-    shopPlaceholder: "*Shopifyストアは未作成",
     blogHeader: "ブログ / ジャーナル",
     searchPlaceholder: "タイトルまたは本文を検索",
     allCategories: "すべてのカテゴリ",
@@ -165,9 +150,6 @@ const translations = {
     digitalHeader: "ผลงานดิจิทัล — คลิกที่ภาพ",
     physicalHeader: "ผลงานออฟไลน์",
     shopHeader: "ร้านค้า",
-    shopText: "สินค้าอย่างเป็นทางการและผลงานออฟไลน์",
-    shopButton: "ไปที่ SHOPIFY",
-    shopPlaceholder: "*ร้านค้า Shopify ยังไม่สร้าง",
     blogHeader: "บล็อก / วารสาร",
     searchPlaceholder: "ค้นหาชื่อเรื่องหรือเนื้อหา",
     allCategories: "ทุกหมวดหมู่",
@@ -592,8 +574,12 @@ function renderPhysicalPage(container) {
 }
 
 function renderShopPage(container) {
-  container.innerHTML = `<div class="brutal-panel"><div class="panel-header">${t('shopHeader')}</div><div class="panel-body"><p style="margin-bottom:1rem;">${t('shopText')}</p><button id="shopify-redirect" class="music-link" style="background:transparent;">${t('shopButton')}</button><p style="margin-top:1rem; font-size:0.7rem;">${t('shopPlaceholder')}</p></div></div>`;
-  document.getElementById("shopify-redirect")?.addEventListener("click", () => alert("Shopify store placeholder — coming soon"));
+  if (!window.XMXShop || typeof window.XMXShop.renderShopPage !== "function") {
+    container.innerHTML = '<div class="brutal-panel"><div class="panel-header">SHOP</div><div class="panel-body">Shop module failed to load. Check shop.js.</div></div>';
+    return;
+  }
+
+  window.XMXShop.renderShopPage(container, currentLang);
 }
 
 function renderBlogPage(container) {
