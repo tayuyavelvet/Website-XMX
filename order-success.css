@@ -1,0 +1,40 @@
+.xmx-confirmation-container { max-width: 1180px; margin: 0 auto; padding-top: 1.4rem; }
+.xmx-confirmation-header {
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  padding: .8rem 0 1.2rem; margin-bottom: 2rem; border-bottom: 1.5px solid #111;
+}
+.xmx-confirmation-brand { color: #111; text-decoration: none; font-family: 'DM Mono', monospace; font-size: .9rem; }
+.xmx-confirmation-brand span { margin: 0 .45rem; color: #888; }
+.xmx-back-link { color: #111; font-family: 'DM Mono', monospace; font-size: .72rem; text-decoration: none; }
+.xmx-order-panel { max-width: 880px; margin: 2rem auto; }
+.xmx-order-panel .panel-body { padding: clamp(1.2rem, 4vw, 2.4rem); }
+.xmx-order-eyebrow { margin: 0 0 .6rem; font-family: 'DM Mono', monospace; font-size: .72rem; letter-spacing: .08em; }
+.xmx-order-panel h1 { margin: 0 0 .65rem; font-size: clamp(1.8rem, 4vw, 2.6rem); line-height: 1.1; }
+.xmx-order-intro { margin: 0 0 1.5rem; color: #444; line-height: 1.5; }
+.xmx-order-reference { margin: 0 0 1.25rem; padding: .8rem; border: 1px solid #bbb; background: #fefcf8; overflow-wrap: anywhere; }
+.xmx-order-reference span { display: block; margin-bottom: .25rem; color: #555; font-family: 'DM Mono', monospace; font-size: .7rem; }
+.xmx-order-reference strong { font-family: 'DM Mono', monospace; font-size: .82rem; }
+.xmx-order-items { border-top: 1.5px solid #111; }
+.xmx-order-item { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .8rem; padding: .8rem 0; border-bottom: 1px solid #bbb; }
+.xmx-order-item-name { font-weight: 600; }
+.xmx-order-item-meta { display: block; margin-top: .2rem; color: #555; font-size: .78rem; }
+.xmx-order-item-total { font-family: 'DM Mono', monospace; font-weight: 600; white-space: nowrap; }
+.xmx-order-totals { max-width: 470px; margin: 1.2rem 0 0 auto; }
+.xmx-order-total-line { display: flex; justify-content: space-between; gap: 1rem; padding: .35rem 0; font-size: .87rem; }
+.xmx-order-total-line strong { font-family: 'DM Mono', monospace; }
+.xmx-order-grand-total { margin-top: .45rem; padding-top: .8rem; border-top: 2px solid #111; font-size: 1rem; font-weight: 700; }
+.xmx-order-grand-total strong { font-size: 1.25rem; }
+.xmx-order-discount { color: #315d2b; }
+.xmx-order-email, .xmx-order-shipping-note { margin: 1.1rem 0 0; font-size: .82rem; line-height: 1.5; color: #444; }
+.xmx-order-error { margin: 1rem 0; padding: .8rem; border: 1px solid #111; background: #f4e3df; font-size: .85rem; }
+.xmx-order-actions { display: flex; flex-wrap: wrap; gap: .65rem; margin-top: 1.7rem; }
+.xmx-order-actions .music-link { display: inline-flex; align-items: center; justify-content: center; padding: .7rem 1rem; text-decoration: none; cursor: pointer; }
+.xmx-order-loading { width: 2rem; height: 2rem; margin: 1rem 0; border: 3px solid #d5d0c6; border-top-color: #111; border-radius: 50%; animation: xmx-spin .8s linear infinite; }
+.xmx-confirmation-footer { margin: 2rem 0; padding-top: 1.2rem; border-top: 1.5px solid #111; text-align: center; font-family: 'DM Mono', monospace; font-size: .72rem; }
+@keyframes xmx-spin { to { transform: rotate(360deg); } }
+@media (max-width: 560px) {
+  .xmx-confirmation-header { align-items: flex-start; flex-direction: column; }
+  .xmx-order-item { grid-template-columns: minmax(0, 1fr); }
+  .xmx-order-item-total { text-align: right; }
+  .xmx-order-actions { flex-direction: column; }
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="no-referrer">
+  <title>Order confirmation | XMX</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="order-success.css">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container xmx-confirmation-container">
+    <header class="xmx-confirmation-header">
+      <a href="index.html" class="xmx-confirmation-brand">XMX <span>|</span> Multidisciplinary Art</a>
+      <a href="index.html" class="xmx-back-link">BACK TO WEBSITE</a>
+    </header>
+
+    <main id="xmx-order-status" class="brutal-panel xmx-order-panel" aria-live="polite" aria-busy="true">
+      <div class="panel-header">SHOP / ORDER</div>
+      <div class="panel-body">
+        <p class="xmx-order-eyebrow">XMX SHOP</p>
+        <h1 id="xmx-order-title">Checking your payment…</h1>
+        <p id="xmx-order-intro" class="xmx-order-intro">We are retrieving the order details from Stripe.</p>
+        <div id="xmx-order-content" class="xmx-order-content">
+          <div class="xmx-order-loading" aria-label="Loading"></div>
+        </div>
+        <p id="xmx-order-error" class="xmx-order-error" hidden></p>
+        <div class="xmx-order-actions">
+          <a class="music-link" href="index.html">RETURN TO XMX</a>
+          <button id="xmx-order-refresh" class="music-link" type="button" hidden>CHECK PAYMENT STATUS AGAIN</button>
+        </div>
+      </div>
+    </main>
+
+    <footer class="xmx-confirmation-footer">© 小貓心</footer>
+  </div>
+  <script src="shop-config.js"></script>
+  <script src="order-success.js"></script>
+</body>
+</html>

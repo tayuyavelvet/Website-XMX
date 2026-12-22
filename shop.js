@@ -8,8 +8,8 @@
 (function () {
   "use strict";
 
-  // Replace this with the deployed Cloudflare Worker URL.
-  const API_BASE = "http://127.0.0.1:8787";
+  // Shared with the order confirmation page; change shop-config.js only.
+  const API_BASE = (window.XMX_SHOP_CONFIG && window.XMX_SHOP_CONFIG.apiBase) || "https://YOUR-XMX-SHOP-WORKER.workers.dev";
   const CURRENCY = "EUR";
 
   const DEMO_PRODUCTS = [
