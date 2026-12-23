@@ -13,9 +13,9 @@
   const CURRENCY = "EUR";
 
   const DEMO_PRODUCTS = [
-    { id: "x", name: "Product X", description: "Sample product X. Replace with your real product in Stripe.", amount: 1000, currency: "eur", image: "", purchasable: false },
-    { id: "y", name: "Product Y", description: "Sample product Y. Replace with your real product in Stripe.", amount: 1500, currency: "eur", image: "", purchasable: false },
-    { id: "z", name: "Product Z", description: "Sample product Z. Replace with your real product in Stripe.", amount: 2000, currency: "eur", image: "", purchasable: false }
+    { id: "x", name: "ZhiTaiYi ? DongDong (Pre-Order)", description: "Physical CD copy of my EP 'ZhiTaiYi？ DongDong - 植太醫？懂懂' from my project 'キーハートから離れて'. DIY/Homemade product, made to order.", amount: 1500, currency: "eur", image: "", purchasable: false },
+    { id: "y", name: "The Peculiar Perichromatic Lamb Club (Pre-Order)", description: "Physical CD copy of my Album 'The Peculiar Perichromatic Lamb Club' from my project 'Anhedonia Schizophrenica Nevrosa'. DIY/Homemade product, made to order.", amount: 1500, currency: "eur", image: "", purchasable: false },
+    { id: "z", name: "mINIMAPHOBIA (Pre-Order)", description: "Physical CDcopy of my EP 'mINIMAPHOBIA' from my project 'キーハートから離れて'. DIY/Homemade product, made to order.", amount: 1500, currency: "eur", image: "", purchasable: false }
   ];
 
   const TEXT = {
