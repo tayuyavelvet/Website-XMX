@@ -31,6 +31,7 @@
       invalidCode: "This code is invalid, expired or not eligible for this order.",
       codeNeeded: "Enter a code first.", noDiscount: "No discount for this quantity.",
       quoteTax: "Merchandise only. Shipping and any applicable tax are calculated in Checkout.",
+      shippingCountry: "Shipping destination", shippingCountryHelp: "Choose the country where the order will be delivered. Stripe will collect your full shipping address.", countryRequired: "Choose a shipping destination before checkout.",
       opening: "Opening secure checkout…", checkoutError: "Could not start checkout. Please try again.",
       autoWins: "The automatic bundle discount is better.", couponWins: "Your coupon gives the better discount.",
       noPrice: "Price unavailable", unavailable: "Not available for purchase yet",
@@ -51,6 +52,7 @@
       invalidCode: "Ce code est invalide, expiré ou non applicable à cette commande.",
       codeNeeded: "Saisissez d’abord un code.", noDiscount: "Aucune remise pour cette quantité.",
       quoteTax: "Articles uniquement. Les frais de livraison et taxes éventuelles sont calculés au paiement.",
+      shippingCountry: "Pays de livraison", shippingCountryHelp: "Choisissez le pays de livraison. Stripe vous demandera ensuite votre adresse complète.", countryRequired: "Choisissez un pays de livraison avant de payer.",
       opening: "Ouverture du paiement sécurisé…", checkoutError: "Impossible de démarrer le paiement. Réessayez.",
       autoWins: "La remise automatique sur le lot est plus avantageuse.", couponWins: "Votre code promo offre la meilleure remise.",
       noPrice: "Prix indisponible", unavailable: "Bientôt disponible à l’achat",
@@ -71,6 +73,7 @@
       invalidCode: "Der Code ist ungültig, abgelaufen oder für diese Bestellung nicht gültig.",
       codeNeeded: "Gib zuerst einen Code ein.", noDiscount: "Kein Rabatt für diese Menge.",
       quoteTax: "Nur Warenwert. Versand und gegebenenfalls Steuern werden beim Checkout berechnet.",
+      shippingCountry: "Lieferland", shippingCountryHelp: "Wählen Sie das Lieferland. Stripe fragt anschließend Ihre vollständige Lieferadresse ab.", countryRequired: "Wählen Sie vor dem Bezahlen ein Lieferland aus.",
       opening: "Sicherer Checkout wird geöffnet…", checkoutError: "Checkout konnte nicht gestartet werden. Bitte erneut versuchen.",
       autoWins: "Der automatische Bundle-Rabatt ist besser.", couponWins: "Dein Gutscheincode bietet den besseren Rabatt.",
       noPrice: "Preis nicht verfügbar", unavailable: "Noch nicht käuflich verfügbar",
@@ -90,6 +93,7 @@
       checking: "驗證中…", validCode: "優惠碼有效，系統將套用優惠碼與組合折扣中較優惠的一項。",
       invalidCode: "優惠碼無效、已過期或不適用於此訂單。", codeNeeded: "請先輸入優惠碼。",
       noDiscount: "此數量沒有折扣。", quoteTax: "僅計算商品金額；運費及適用稅額將於結帳時計算。",
+      shippingCountry: "配送國家", shippingCountryHelp: "請選擇收貨國家。Stripe 接著會要求您填寫完整收貨地址。", countryRequired: "付款前請先選擇配送國家。",
       opening: "正在開啟安全結帳…", checkoutError: "無法開始結帳，請再試一次。",
       autoWins: "自動組合折扣較優惠。", couponWins: "優惠碼提供較高折扣。",
       noPrice: "無法取得價格", unavailable: "尚未開放購買",
@@ -108,6 +112,7 @@
       checking: "確認中…", validCode: "コードを確認しました。セット割引とクーポンのうち、お得な方を適用します。",
       invalidCode: "コードが無効、期限切れ、またはこの注文には適用できません。", codeNeeded: "先にコードを入力してください。",
       noDiscount: "この数量では割引はありません。", quoteTax: "商品代金のみ。送料と該当する税金は決済時に計算されます。",
+      shippingCountry: "配送先の国", shippingCountryHelp: "配送先の国を選択してください。Stripeで完全な配送先住所を入力します。", countryRequired: "決済前に配送先の国を選択してください。",
       opening: "安全な決済画面を開いています…", checkoutError: "決済を開始できませんでした。もう一度お試しください。",
       autoWins: "セット自動割引の方がお得です。", couponWins: "クーポンコードの方がお得です。",
       noPrice: "価格を取得できません", unavailable: "購入準備中",
@@ -126,6 +131,7 @@
       checking: "กำลังตรวจสอบ…", validCode: "รหัสใช้ได้ ระบบจะเลือกส่วนลดที่คุ้มค่ากว่าระหว่างคูปองกับส่วนลดชุดสินค้า",
       invalidCode: "รหัสไม่ถูกต้อง หมดอายุ หรือใช้กับคำสั่งซื้อนี้ไม่ได้", codeNeeded: "กรอกรหัสก่อน",
       noDiscount: "จำนวนนี้ไม่มีส่วนลด", quoteTax: "เฉพาะยอดสินค้า ค่าจัดส่งและภาษีที่เกี่ยวข้องจะคำนวณตอนชำระเงิน",
+      shippingCountry: "ประเทศปลายทาง", shippingCountryHelp: "เลือกประเทศที่จะจัดส่ง จากนั้น Stripe จะขอที่อยู่จัดส่งแบบเต็มของคุณ。", countryRequired: "โปรดเลือกประเทศปลายทางก่อนชำระเงิน",
       opening: "กำลังเปิดหน้าชำระเงินที่ปลอดภัย…", checkoutError: "เริ่มชำระเงินไม่ได้ โปรดลองอีกครั้ง",
       autoWins: "ส่วนลดชุดสินค้าอัตโนมัติคุ้มกว่า", couponWins: "คูปองของคุณให้ส่วนลดมากกว่า",
       noPrice: "ไม่มีราคา", unavailable: "ยังไม่พร้อมจำหน่าย",
@@ -134,6 +140,24 @@
       serverNotReady: "รายการสาธิต — เปิดใช้การชำระเงินหลังตั้งค่าสินค้า Stripe", codeApplied: "บันทึกรหัสคูปองสำหรับการชำระเงินครั้งถัดไปแล้ว"
     }
   };
+
+
+  const SHIPPING_COUNTRY_CODES = ["AC", "AD", "AE", "AF", "AG", "AI", "AL", "AM", "AO", "AQ", "AR", "AT", "AU", "AW", "AX", "AZ", "BA", "BB", "BD", "BE", "BF", "BG", "BH", "BI", "BJ", "BL", "BM", "BN", "BO", "BQ", "BR", "BS", "BT", "BV", "BW", "BY", "BZ", "CA", "CD", "CF", "CG", "CH", "CI", "CK", "CL", "CM", "CN", "CO", "CR", "CV", "CW", "CY", "CZ", "DE", "DJ", "DK", "DM", "DO", "DZ", "EC", "EE", "EG", "EH", "ER", "ES", "ET", "FI", "FJ", "FK", "FO", "FR", "GA", "GB", "GD", "GE", "GF", "GG", "GH", "GI", "GL", "GM", "GN", "GP", "GQ", "GR", "GS", "GT", "GU", "GW", "GY", "HK", "HN", "HR", "HT", "HU", "ID", "IE", "IL", "IM", "IN", "IO", "IQ", "IS", "IT", "JE", "JM", "JO", "JP", "KE", "KG", "KH", "KI", "KM", "KN", "KR", "KW", "KY", "KZ", "LA", "LB", "LC", "LI", "LK", "LR", "LS", "LT", "LU", "LV", "LY", "MA", "MC", "MD", "ME", "MF", "MG", "MK", "ML", "MM", "MN", "MO", "MQ", "MR", "MS", "MT", "MU", "MV", "MW", "MX", "MY", "MZ", "NA", "NC", "NE", "NG", "NI", "NL", "NO", "NP", "NR", "NU", "NZ", "OM", "PA", "PE", "PF", "PG", "PH", "PK", "PL", "PM", "PN", "PR", "PS", "PT", "PY", "QA", "RE", "RO", "RS", "RU", "RW", "SA", "SB", "SC", "SD", "SE", "SG", "SH", "SI", "SJ", "SK", "SL", "SM", "SN", "SO", "SR", "SS", "ST", "SV", "SX", "SZ", "TA", "TC", "TD", "TF", "TG", "TH", "TJ", "TK", "TL", "TM", "TN", "TO", "TR", "TT", "TV", "TW", "TZ", "UA", "UG", "US", "UY", "UZ", "VA", "VC", "VE", "VG", "VN", "VU", "WF", "WS", "XK", "YE", "YT", "ZA", "ZM", "ZW", "ZZ"];
+  const COUNTRY_LOCALES = { EN: "en", FR: "fr", DE: "de", ZH: "zh", JA: "ja", TH: "th" };
+
+  function shippingCountryOptions(lang) {
+    let displayNames = null;
+    try {
+      if (typeof Intl.DisplayNames === "function") {
+        displayNames = new Intl.DisplayNames([COUNTRY_LOCALES[lang] || "en"], { type: "region" });
+      }
+    } catch (_) { /* Fall back to country codes in older browsers. */ }
+    const names = SHIPPING_COUNTRY_CODES.map((code) => ({
+      code, name: displayNames ? displayNames.of(code) : code
+    })).sort((a, b) => a.name.localeCompare(b.name));
+    names.sort((a, b) => a.code === "FR" ? -1 : (b.code === "FR" ? 1 : a.name.localeCompare(b.name)));
+    return names.map((item) => `<option value="${item.code}" ${item.code === "FR" ? "selected" : ""}>${escapeHtml(item.name)} (${item.code})</option>`).join("");
+  }
 
   const state = {
     products: DEMO_PRODUCTS.slice(),
@@ -349,23 +373,56 @@
 
   async function startCheckout(items, container, orderKind) {
     if (state.busy) return;
+
+    const countrySelect = container.querySelector("#xmx-shipping-country");
+    const shippingCountry = countrySelect ? String(countrySelect.value || "").toUpperCase() : "";
+    if (!/^[A-Z]{2}$/.test(shippingCountry)) {
+      setMessage(container, t("countryRequired"), "error");
+      if (countrySelect) countrySelect.focus();
+      return;
+    }
+
     state.busy = true;
     renderProducts(container);
+
     const checkoutButton = container.querySelector("#xmx-bundle-checkout");
-    if (checkoutButton) { checkoutButton.disabled = true; checkoutButton.textContent = t("opening"); }
+    if (checkoutButton) {
+      checkoutButton.disabled = true;
+      checkoutButton.textContent = t("opening");
+    }
+
     setMessage(container, t("opening"), "info");
+
     try {
       const result = await api("/api/checkout", {
         items,
         couponCode: state.appliedCoupon || "",
-        orderKind
+        orderKind,
+        shippingCountry
       });
-      if (!result.url || !/^https:\/\//i.test(result.url)) throw new Error("Invalid checkout URL");
-      window.location.assign(result.url);
+
+      if (!result.url) {
+        throw new Error("Stripe did not return a hosted Checkout URL.");
+      }
+
+      let checkoutUrl;
+      try {
+        checkoutUrl = new URL(result.url);
+      } catch (_) {
+        throw new Error("Stripe returned an invalid Checkout URL.");
+      }
+      if (checkoutUrl.protocol !== "https:") {
+        throw new Error("Stripe returned an insecure Checkout URL.");
+      }
+
+      window.location.assign(checkoutUrl.href);
     } catch (error) {
       state.busy = false;
       renderProducts(container);
-      if (checkoutButton) { checkoutButton.disabled = false; checkoutButton.textContent = t("checkout"); }
+      if (checkoutButton) {
+        checkoutButton.disabled = selectedUnitCount() === 0 || !state.products.some((item) => item.purchasable);
+        checkoutButton.textContent = t("checkout");
+      }
       setMessage(container, error.message || t("checkoutError"), "error");
     }
   }
@@ -444,6 +501,11 @@
             </div>
             <p id="xmx-shop-message" class="xmx-shop-message" role="status" aria-live="polite" hidden></p>
           </div>
+          <div class="xmx-shipping-country-block">
+            <label for="xmx-shipping-country">${t("shippingCountry")}</label>
+            <select id="xmx-shipping-country" name="shippingCountry" required>${shippingCountryOptions(state.lang)}</select>
+            <p class="xmx-shop-note">${t("shippingCountryHelp")}</p>
+          </div>
           <h2 class="xmx-shop-section-title">${t("intro")}</h2>
           <div id="xmx-product-grid" class="xmx-product-grid"><p class="xmx-shop-empty">${t("loading")}</p></div>
           <p class="xmx-shop-note">${t("serverNotReady")}</p>
@@ -461,7 +523,8 @@
           </div>
           <button id="xmx-bundle-checkout" type="button" class="music-link xmx-bundle-checkout" disabled>${t("checkout")}</button>
         </div>
-      </section>`;
+      </section>
+`;
 
     bindEvents(container);
     renderBundleRows(container);

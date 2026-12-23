@@ -131,3 +131,34 @@
   .xmx-coupon-controls { flex-direction: column; }
   .xmx-coupon-controls .music-link { width: 100%; }
 }
+
+
+/* Shipping destination selector used before redirecting to Stripe-hosted Checkout. */
+.xmx-shipping-country-block {
+  display: grid;
+  gap: .55rem;
+  max-width: 560px;
+  margin: 0 0 1.7rem;
+}
+.xmx-shipping-country-block label {
+  font-family: 'DM Mono', monospace;
+  font-size: .72rem;
+  font-weight: 600;
+  letter-spacing: .5px;
+  text-transform: uppercase;
+}
+.xmx-shipping-country-block select {
+  width: 100%;
+  min-width: 0;
+  border: 1.5px solid #111;
+  border-radius: 0;
+  background: #fefcf8;
+  padding: .65rem .75rem;
+  color: #111;
+  font: inherit;
+}
+.xmx-shipping-country-block select:focus-visible {
+  outline: 3px solid #8a6cff;
+  outline-offset: 2px;
+}
+.xmx-shipping-country-block .xmx-shop-note { margin: 0; }
