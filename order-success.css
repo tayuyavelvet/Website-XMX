@@ -38,3 +38,44 @@
   .xmx-order-item-total { text-align: right; }
   .xmx-order-actions { flex-direction: column; }
 }
+.print-order-button {
+    display: block;
+    margin: 30px auto;
+    padding: 14px 28px;
+    background: #111;
+    color: #fff;
+    border: 1px solid #111;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 12px;
+    letter-spacing: 1px;
+    transition: opacity 0.2s ease;
+}
+
+.print-order-button:hover {
+    opacity: 0.75;
+}
+@media print {
+    body {
+        background: white !important;
+        color: black !important;
+    }
+
+    .print-order-button,
+    nav,
+    header,
+    footer {
+        display: none !important;
+    }
+
+    main {
+        width: 100% !important;
+        max-width: none !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    * {
+        box-shadow: none !important;
+    }
+}

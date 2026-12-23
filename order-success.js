@@ -81,7 +81,7 @@
       ? `<p class="xmx-order-email">Receipt email: <strong>${escapeHtml(order.customerEmail)}</strong></p>`
       : "";
     const shippingNote = order.shippingAddressCollected
-      ? `<p class="xmx-order-shipping-note">Your shipping address was collected securely during Stripe Checkout. You can review it in your Stripe payment details.</p>`
+      ? `<p class="xmx-order-shipping-note">Your order details are retrieved directly from Stripe. XMX does not store a separate copy of your order information. Your payment and order records remain available through Stripe.</p>`
       : "";
 
     content.innerHTML = `
@@ -133,3 +133,12 @@
 
   loadOrder();
 })();
+document.addEventListener("DOMContentLoaded", () => {
+    const printButton = document.getElementById("print-order");
+
+    if (printButton) {
+        printButton.addEventListener("click", () => {
+            window.print();
+        });
+    }
+});
